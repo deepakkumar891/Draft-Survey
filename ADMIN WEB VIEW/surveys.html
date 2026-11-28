@@ -23,6 +23,7 @@
         </div>
         <div class="brand-titles">
           <span class="brand-name">Vessel Draft Survey</span>
+          <span class="brand-subtitle">Admin Panel</span>
         </div>
       </div>
 
@@ -107,7 +108,7 @@
         <section class="surveys-list-card">
           <div class="list-header">Synced Field Surveys</div>
           <div id="surveysList">
-            <div class="survey-item active" onclick="selectSurvey('SUR-2026-0114-001', 'MV Ocean Star', 'Mumbai Port', '14 Nov 2026', '9.40', '9.42', '9.55', '9.58', '9.49 m', '0.15 m (Aft)', '72,380 MT', '65,280 MT', 65000, 65280, 65190, true, this)">
+            <div class="survey-item active" onclick="selectSurvey('SUR-2026-0114-001', 'MV Ocean Star', 'Mumbai Port', '14 Nov 2026', '9.40', '9.42', '9.47', '9.50', '9.55', '9.58', '9.49 m', '0.15 m (Aft)', '72,380 MT', '65,280 MT', 65000, 65280, 65190, true, this)">
               <div class="item-top">
                 <span class="item-id">SUR-2026-0114-001</span>
                 <span class="badge badge-verified">Verified</span>
@@ -116,7 +117,7 @@
               <div class="item-meta">14 Nov 2026 • Mumbai Port • Diff: +0.43%</div>
             </div>
 
-            <div class="survey-item" onclick="selectSurvey('SUR-2026-0114-002', 'MV Sea Horizon', 'Singapore Port', '14 Nov 2026', '8.60', '8.62', '8.70', '8.74', '8.65 m', '0.12 m (Aft)', '58,920 MT', '51,400 MT', 51800, 51400, 51520, false, this)">
+            <div class="survey-item" onclick="selectSurvey('SUR-2026-0114-002', 'MV Sea Horizon', 'Singapore Port', '14 Nov 2026', '8.60', '8.62', '8.65', '8.68', '8.70', '8.74', '8.65 m', '0.12 m (Aft)', '58,920 MT', '51,400 MT', 51800, 51400, 51520, false, this)">
               <div class="item-top">
                 <span class="item-id">SUR-2026-0114-002</span>
                 <span class="badge badge-danger">&gt; 0.5% Alert</span>
@@ -125,7 +126,7 @@
               <div class="item-meta">14 Nov 2026 • Singapore Port • <span class="value-difference">Diff: -0.77%</span></div>
             </div>
 
-            <div class="survey-item" onclick="selectSurvey('SUR-2026-0113-007', 'MV Atlantic Voyager', 'Dubai Port', '13 Nov 2026', '10.10', '10.12', '10.20', '10.22', '10.15 m', '0.10 m (Aft)', '76,200 MT', '68,100 MT', 68000, 68100, 68050, true, this)">
+            <div class="survey-item" onclick="selectSurvey('SUR-2026-0113-007', 'MV Atlantic Voyager', 'Dubai Port', '13 Nov 2026', '10.10', '10.12', '10.15', '10.17', '10.20', '10.22', '10.15 m', '0.10 m (Aft)', '76,200 MT', '68,100 MT', 68000, 68100, 68050, true, this)">
               <div class="item-top">
                 <span class="item-id">SUR-2026-0113-007</span>
                 <span class="badge badge-verified">Verified</span>
@@ -134,7 +135,7 @@
               <div class="item-meta">13 Nov 2026 • Dubai Port • Diff: +0.15%</div>
             </div>
 
-            <div class="survey-item" onclick="selectSurvey('SUR-2026-0112-004', 'MV Pacific Titan', 'Rotterdam', '12 Nov 2026', '11.15', '11.18', '11.25', '11.28', '11.20 m', '0.10 m (Aft)', '84,150 MT', '76,500 MT', 77050, 76500, 76620, true, this)">
+            <div class="survey-item" onclick="selectSurvey('SUR-2026-0112-004', 'MV Pacific Titan', 'Rotterdam', '12 Nov 2026', '11.15', '11.18', '11.20', '11.23', '11.25', '11.28', '11.20 m', '0.10 m (Aft)', '84,150 MT', '76,500 MT', 77050, 76500, 76620, true, this)">
               <div class="item-top">
                 <span class="item-id">SUR-2026-0112-004</span>
                 <span class="badge badge-danger">&gt; 0.5% Alert</span>
@@ -163,27 +164,51 @@
             </div>
           </div>
 
-          <div class="section-title">Verified Draft Readings (m)</div>
-          <div class="draft-cards-grid">
-            <div class="draft-mark-box">
-              <div class="mark-station">Forward Port (FP)</div>
-              <div class="mark-value" id="markFP">9.40 m</div>
-              <div class="mark-status">AI Verified</div>
+          <div class="section-title">Verified Draft Readings (m) · Bird's-eye view</div>
+          <div class="ship-draft-view" aria-label="Bird's-eye view of the vessel with draft readings">
+            <div class="ship-draft-point ship-draft-forward-port">
+              <span class="mark-station">Forward Port (FP)</span>
+              <strong class="mark-value" id="markFP">9.40 m</strong>
+              <span class="mark-status" id="markFPStatus">AI Verified</span>
             </div>
-            <div class="draft-mark-box">
-              <div class="mark-station">Forward Starboard (FS)</div>
-              <div class="mark-value" id="markFS">9.42 m</div>
-              <div class="mark-status">AI Verified</div>
+            <div class="ship-plan">
+              <span class="ship-direction">Bow / Forward</span>
+              <svg class="ship-plan-svg" viewBox="0 0 180 360" role="img" aria-label="Top-down ship outline; bow forward, stern aft">
+                <path class="ship-hull" d="M90 8 C66 34 31 52 27 99 L18 290 Q18 336 90 352 Q162 336 162 290 L153 99 C149 52 114 34 90 8Z"/>
+                <path class="ship-deck" d="M90 28 C70 49 43 65 40 104 L33 286 Q33 321 90 337 Q147 321 147 286 L140 104 C137 65 110 49 90 28Z"/>
+                <rect class="ship-bridge" x="70" y="61" width="40" height="34" rx="5"/>
+                <rect class="ship-hatch" x="48" y="111" width="84" height="43" rx="4"/>
+                <rect class="ship-hatch" x="45" y="164" width="90" height="43" rx="4"/>
+                <rect class="ship-hatch" x="42" y="217" width="96" height="43" rx="4"/>
+                <path class="ship-stern-mark" d="M63 291 H117 M70 302 H110 M77 313 H103"/>
+                <text class="ship-centerline-label" x="90" y="187" text-anchor="middle">VESSEL</text>
+              </svg>
+              <span class="ship-direction">Stern / Aft</span>
             </div>
-            <div class="draft-mark-box">
-              <div class="mark-station">Aft Port (AP)</div>
-              <div class="mark-value" id="markAP">9.55 m</div>
-              <div class="mark-status" id="markAPStatus">AI Verified</div>
+            <div class="ship-draft-point ship-draft-forward-starboard">
+              <span class="mark-station">Forward Starboard (FS)</span>
+              <strong class="mark-value" id="markFS">9.42 m</strong>
+              <span class="mark-status" id="markFSStatus">AI Verified</span>
             </div>
-            <div class="draft-mark-box">
-              <div class="mark-station">Aft Starboard (AS)</div>
-              <div class="mark-value" id="markAS">9.58 m</div>
-              <div class="mark-status">AI Verified</div>
+            <div class="ship-draft-point ship-draft-mid-port">
+              <span class="mark-station">Midship Port (MP)</span>
+              <strong class="mark-value" id="markMP">9.47 m</strong>
+              <span class="mark-status" id="markMPStatus">AI Verified</span>
+            </div>
+            <div class="ship-draft-point ship-draft-mid-starboard">
+              <span class="mark-station">Midship Starboard (MS)</span>
+              <strong class="mark-value" id="markMS">9.50 m</strong>
+              <span class="mark-status" id="markMSStatus">AI Verified</span>
+            </div>
+            <div class="ship-draft-point ship-draft-aft-port">
+              <span class="mark-station">Aft Port (AP)</span>
+              <strong class="mark-value" id="markAP">9.55 m</strong>
+              <span class="mark-status" id="markAPStatus">AI Verified</span>
+            </div>
+            <div class="ship-draft-point ship-draft-aft-starboard">
+              <span class="mark-station">Aft Starboard (AS)</span>
+              <strong class="mark-value" id="markAS">9.58 m</strong>
+              <span class="mark-status" id="markASStatus">AI Verified</span>
             </div>
           </div>
 
@@ -214,12 +239,12 @@
               <div class="hydro-value" id="finBL">65,000 MT</div>
             </div>
             <div class="hydro-tile">
-              <div class="hydro-label">Cargo (Draft Survey)</div>
+              <div class="hydro-label">Ship Scale (Draft Survey)</div>
               <div class="hydro-value" id="finDraft">65,280 MT</div>
             </div>
             <div class="hydro-tile hydro-tile-ok" id="finDiscTile">
-              <div class="hydro-label">Discrepancy (B/L vs Draft)</div>
-              <div class="hydro-value" id="finDisc">+280 MT (+0.43%)</div>
+              <div class="hydro-label">Discrepancy (Shore vs Ship Scale)</div>
+              <div class="hydro-value" id="finDisc">-90 MT (-0.14%)</div>
               <span class="disc-badge-green" id="finDiscBadge">Within 0.5% Limit</span>
             </div>
             <div class="hydro-tile">
@@ -239,7 +264,7 @@
   </div>
 
   <script>
-    function selectSurvey(id, vessel, port, date, fp, fs, ap, as, mean, trim, disp, dwt, blMt, draftMt, shoreMt, isVerified, el) {
+    function selectSurvey(id, vessel, port, date, fp, fs, mp, ms, ap, as, mean, trim, disp, dwt, blMt, draftMt, shoreMt, isVerified, el) {
       document.querySelectorAll('.survey-item').forEach(i => i.classList.remove('active'));
       el.classList.add('active');
 
@@ -247,19 +272,24 @@
       document.getElementById('inspSub').innerText = id + ' • ' + date + ' • ' + port;
       document.getElementById('markFP').innerText = fp + ' m';
       document.getElementById('markFS').innerText = fs + ' m';
+      document.getElementById('markMP').innerText = mp + ' m';
+      document.getElementById('markMS').innerText = ms + ' m';
       document.getElementById('markAP').innerText = ap + ' m';
       document.getElementById('markAS').innerText = as + ' m';
-      document.getElementById('markAPStatus').innerText = isVerified ? 'AI Verified' : 'Manual Edit';
-      document.getElementById('markAPStatus').style.color = isVerified ? '#15803D' : '#B45309';
+      ['FP', 'FS', 'MP', 'MS', 'AP', 'AS'].forEach(mark => {
+        const status = document.getElementById('mark' + mark + 'Status');
+        status.innerText = isVerified ? 'AI Verified' : 'Manual Edit';
+        status.style.color = isVerified ? '#15803D' : '#B45309';
+      });
 
       document.getElementById('hydroMean').innerText = mean;
       document.getElementById('hydroTrim').innerText = trim;
       document.getElementById('hydroDisp').innerText = disp;
       document.getElementById('hydroDwt').innerText = dwt;
 
-      const diffMt = draftMt - blMt;
-      const diffPct = blMt > 0 ? (diffMt / blMt) * 100 : 0;
-      const sign = diffMt >= 0 ? '+' : '';
+      const diffMt = shoreMt - draftMt;
+      const diffPct = draftMt > 0 ? (diffMt / draftMt) * 100 : 0;
+      const sign = diffMt > 0 ? '+' : '';
       const isOverLimit = Math.abs(diffPct) > 0.5;
 
       document.getElementById('finBL').innerText = blMt.toLocaleString() + ' MT';

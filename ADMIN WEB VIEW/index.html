@@ -27,6 +27,7 @@
         </div>
         <div class="brand-titles">
           <span class="brand-name">Vessel Draft Survey</span>
+          <span class="brand-subtitle">Admin Panel</span>
         </div>
       </div>
     </div>
@@ -194,19 +195,20 @@
 
         <table>
           <thead>
-            <tr>
+            <tr align="center">
               <th>Survey ID</th>
               <th>Vessel Name</th>
               <th>Surveyor</th>
-              <th>Mean Draft & Disp.</th>
-              <th>Cargo (B/L vs Draft)</th>
-              <th>Discrepancy</th>
+              <th>Hydro. Draft & Disp.</th>
+              <th>Cargo (B/L vs Survey)</th>
+              <th>Short / Excess Lift (Target - B/L)</th>
+              <th>Discrepancy (Shore vs Ship)</th>
               <th>Status</th>
               <th class="text-right">Action</th>
             </tr>
           </thead>
           <tbody id="surveysBody">
-            <tr data-status="verified">
+            <tr data-status="verified" align="center">
               <td><span class="survey-id-tag">SUR-2026-0114-001</span></td>
               <td>
                 <span class="vessel-name">MV Ocean Star</span>
@@ -218,17 +220,21 @@
                 <div class="disp-sub">72,380 MT</div>
               </td>
               <td>
-                <div class="draft-val">65,280 MT</div>
-                <div class="disp-sub">B/L: 65,000 • Shore: 65,190</div>
+                <div class="draft-val">B/L: 65,000 MT</div>
+                <div class="disp-sub">Target: 65,280 MT</div>
               </td>
-              <td><span class="badge badge-verified">+0.43% (+280 MT)</span></td>
+              <td><span class="badge badge-verified">+280 MT Excess (+0.43%)</span></td>
+              <td>
+                <div class="draft-val">-90 MT (-0.14%)</div>
+                <div class="disp-sub">Shore: 65,190 · Ship: 65,280 MT</div>
+              </td>
               <td><span class="badge badge-verified">AI Verified</span></td>
               <td class="text-right">
-                <a href="surveys.html" class="action-btn">Audit / View</a>
+                <a href="surveys.html" class="action-btn">Audit</a>
               </td>
             </tr>
 
-            <tr data-status="flagged">
+            <tr data-status="flagged" align="center">
               <td><span class="survey-id-tag">SUR-2026-0114-002</span></td>
               <td>
                 <span class="vessel-name">MV Sea Horizon</span>
@@ -240,17 +246,21 @@
                 <div class="disp-sub">58,920 MT</div>
               </td>
               <td>
-                <div class="draft-val">51,400 MT</div>
-                <div class="disp-sub">B/L: 51,800 • Shore: 51,520</div>
+                <div class="draft-val">B/L: 51,800 MT</div>
+                <div class="disp-sub">Target: 51,400 MT</div>
               </td>
-              <td><span class="badge badge-danger">-0.77% (-400 MT)</span></td>
+              <td><span class="badge badge-danger">-400 MT Shortage (-0.77%)</span></td>
+              <td>
+                <div class="draft-val">+120 MT (+0.23%)</div>
+                <div class="disp-sub">Shore: 51,520 · Ship: 51,400 MT</div>
+              </td>
               <td><span class="badge badge-flagged">Manual Override</span></td>
               <td class="text-right">
-                <a href="surveys.html" class="action-btn">Audit / View</a>
+                <a href="surveys.html" class="action-btn">Audit</a>
               </td>
             </tr>
 
-            <tr data-status="verified">
+            <tr data-status="verified" align="center">
               <td><span class="survey-id-tag">SUR-2026-0113-007</span></td>
               <td>
                 <span class="vessel-name">MV Atlantic Voyager</span>
@@ -262,17 +272,21 @@
                 <div class="disp-sub">76,200 MT</div>
               </td>
               <td>
-                <div class="draft-val">68,100 MT</div>
-                <div class="disp-sub">B/L: 68,000 • Shore: 68,050</div>
+                <div class="draft-val">B/L: 68,000 MT</div>
+                <div class="disp-sub">Target: 68,100 MT</div>
               </td>
-              <td><span class="badge badge-verified">+0.15% (+100 MT)</span></td>
+              <td><span class="badge badge-verified">+100 MT Excess (+0.15%)</span></td>
+              <td>
+                <div class="draft-val">-50 MT (-0.07%)</div>
+                <div class="disp-sub">Shore: 68,050 · Ship: 68,100 MT</div>
+              </td>
               <td><span class="badge badge-verified">AI Verified</span></td>
               <td class="text-right">
-                <a href="surveys.html" class="action-btn">Audit / View</a>
+                <a href="surveys.html" class="action-btn">Audit</a>
               </td>
             </tr>
 
-            <tr data-status="flagged">
+            <tr data-status="flagged" align="center">
               <td><span class="survey-id-tag">SUR-2026-0112-004</span></td>
               <td>
                 <span class="vessel-name">MV Pacific Titan</span>
@@ -284,13 +298,17 @@
                 <div class="disp-sub">84,150 MT</div>
               </td>
               <td>
-                <div class="draft-val">76,500 MT</div>
-                <div class="disp-sub">B/L: 77,050 • Shore: 76,620</div>
+                <div class="draft-val">B/L: 77,050 MT</div>
+                <div class="disp-sub">Target: 76,500 MT</div>
               </td>
-              <td><span class="badge badge-danger">-0.71% (-550 MT)</span></td>
+              <td><span class="badge badge-danger">-550 MT Shortage (-0.71%)</span></td>
+              <td>
+                <div class="draft-val">+120 MT (+0.16%)</div>
+                <div class="disp-sub">Shore: 76,620 · Ship: 76,500 MT</div>
+              </td>
               <td><span class="badge badge-verified">AI Verified</span></td>
               <td class="text-right">
-                <a href="surveys.html" class="action-btn">Audit / View</a>
+                <a href="surveys.html" class="action-btn">Audit</a>
               </td>
             </tr>
           </tbody>

@@ -434,12 +434,12 @@
       display: inline-flex;
       align-items: center;
       gap: 6px;
-      padding: 7px 14px;
+      padding: 7px 10px;
       background: #EFF6FF;
       color: var(--action-blue);
-      border: 1px solid #BFDBFE;
-      border-radius: 6px;
-      font-size: 13px;
+      border: 2px solid #BFDBFE;
+      border-radius: 12px;
+      font-size: 14px;
       font-weight: 600;
       text-decoration: none;
       cursor: pointer;
@@ -451,4 +451,3 @@
       color: #FFFFFF;
       border-color: var(--action-blue);
     }
-  

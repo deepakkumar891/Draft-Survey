@@ -81,3 +81,10 @@
 .section-title-spaced {
   margin-top: 6px;
 }
+
+.brand-subtitle {
+  font-size: 14px;
+  color: #DC2626;
+  text-align: center;
+  margin-top: 4px;
+}
